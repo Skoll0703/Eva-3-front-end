@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
-import "./App.css";
-import Header from "./components/Header";
-import SearchBar from "./components/SearchBar";
-import CourseList from "./components/CourseList";
+import "./app.css";
+import Header from "./componentes/header";
+import SearchBar from "./componentes/searchBar";
+import CourseList from "./componentes/courseList";
 import { getCourses } from "./services/courseService";
 import { useLocalStorage } from "./hooks/useLocalStorage";
 function App() {

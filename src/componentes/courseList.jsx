@@ -1,4 +1,4 @@
-import CourseCard from "./CourseCard";
+import CourseCard from "./courseCard";
 const CourseList = ({ courses, favorites, onToggleFavorite }) => {
  if (courses.length === 0) {
  return <p className="message">No se encontraron cursos.</p>;
